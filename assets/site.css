@@ -172,7 +172,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .guides-header .wrap,.guides-footer .wrap{padding-inline:20px}
 .guides-header .nav{gap:12px}
 .guides-header .brand{flex-shrink:0}
-.guides-header .nav-check{white-space:nowrap}
+.guides-header .nav-check{display:inline-flex;white-space:nowrap}
 .guides-footer .footer-links{gap:12px 20px}
 .article .breadcrumbs a{display:inline-block;padding:5px 0}
 .article li{overflow-wrap:anywhere}
